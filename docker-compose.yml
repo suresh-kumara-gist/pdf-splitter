@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  pdf-splitter:
+    build: .
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
+    command: python app.py
